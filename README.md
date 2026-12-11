@@ -1,64 +1,59 @@
-<h1 align="center">Felipe Romero Diaz</h1>
-
-<h3 align="center">Data Scientist | AI Specialist | Backend Architecture</h3>
-
 <div align="center">
-  <a href="https://www.linkedin.com/in/felipe-romero-diaz/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
-  </a>
+
+# Felipe Romero Diaz
+
+### Data Scientist & Digital Analytics | AI Automation
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-romero-diaz/)
+
 </div>
 
 ---
 
-### Resumen Profesional
+### Perfil Profesional
 
-Estudiante de último año de Ingeniería en Informática, especializado en Ciencia de Datos e Inteligencia Artificial. Enfocado en el diseño de arquitecturas de bases de datos relacionales, desarrollo backend en Python y la construcción de soluciones analíticas para la optimización de procesos de negocio.
+**Ingeniero en Informática** especializado en **Ciencia de Datos, Analítica Digital, Automatización con IA Generativa**. Enfocado en transformar datos complejos en decisiones estratégicas mediante arquitecturas analíticas escalables, ecosistemas de medición avanzados y flujos impulsados por inteligencia artificial.
 
-* **Enfoque Actual:** Entrenamiento de modelos predictivos (Machine Learning), Análisis de Datos Estructurados y Arquitectura Backend.
-* **Certificaciones:** Artificial Intelligence Professional Certification (CAIPC), Generative AI Professional Certification (GAIPC).
-* **Competencias Core:** Estructuración de datos, Business Intelligence avanzado (GA4) y diseño de APIs RESTful.
-
----
-
-### Stack Tecnológico
-
-<br>
-
-<div align="left">
-  <!-- Lenguajes y Data Science -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" title="Python" />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter logo" title="Jupyter Notebooks" />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="tensorflow logo" title="TensorFlow" />
-  <img width="15" />
-  
-  <!-- Bases de Datos y Backend -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo" title="PostgreSQL" />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo" title="MySQL" />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite logo" title="SQLite" />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo" title="Django REST Framework" />
-  <img width="15" />
-
-  <!-- Infraestructura y Herramientas -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo" title="Docker" />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="aws logo" title="AWS" />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" alt="googlecloud logo" title="Google Cloud" />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo" title="Git" />
-</div>
-
-<br>
+- **Digital Analytics & AI Automation:** Implementación y auditoría técnica de ecosistemas de medición (**GA4**, **Google Tag Manager**, validación de *dataLayers*), automatización de reportería y desarrollo de *pipelines* con **IA Generativa** para análisis multimedia y mapeo web.
+- **Consultoría & Arquitectura de Soluciones Independiente:** Diseño de infraestructuras *cloud*, APIs RESTful, modelos de datos relacionales y despliegue de plataformas digitales de alto rendimiento.
 
 ---
 
-### Actividad y Métricas
+### Stack Tecnológico & Ecosistema
+
+**Data Science, IA & Analítica Digital**
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Google_Analytics_4-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="GA4" />
+  <img src="https://img.shields.io/badge/Google_Tag_Manager-246FDB?style=for-the-badge&logo=googletagmanager&logoColor=white" alt="GTM" />
+  <img src="https://img.shields.io/badge/Generative_AI_&_LLMs-412991?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Generative AI" />
+</p>
+
+**Bases de Datos & Data Warehousing**
+<p align="left">
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+</p>
+
+**Arquitectura Backend, Cloud & DevOps**
+<p align="left">
+  <img src="https://img.shields.io/badge/Django_REST-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django REST" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+---
+
+### Actividad y Métricas en GitHub
 
 <div align="left">
-  <img src="https://streak-stats.demolab.com?user=ignvcio404&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="190" alt="GitHub Streak Graph" />
+  <img src="https://streak-stats.demolab.com?user=ignvcio404&locale=es&mode=daily&theme=github-dark-blue&hide_border=false&border_radius=6" height="185" alt="GitHub Streak Graph" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ignvcio404&layout=compact&theme=github_dark&border_radius=6&hide_border=false" height="185" alt="Top Languages" />
 </div>
